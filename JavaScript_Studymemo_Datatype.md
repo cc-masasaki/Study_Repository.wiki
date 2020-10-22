@@ -26,6 +26,8 @@ typeof(NaN);
 -> NaN
 
 </pre>
+[NaNの解説](https://developer.mozilla.org/ja/docs/Web/JavaScript/Reference/Global_Objects/NaN)<br>
+
 ## Boolean(真偽型)
 <pre>
 trueとfalseの2つ。
@@ -41,7 +43,15 @@ true + false;
 -> 1
 
 </pre>
+## Object(オブジェクト型)
+<pre>
+Array(配列)もObject(オブジェクト)もobjectとして認識される。
+typeof([]);
+-> 'object'
+typeof({});
+-> 'object'
 
+</pre>
 **ぶっとい**<br>
 _ななめってる_<br>
 `var = a1;`<br>
