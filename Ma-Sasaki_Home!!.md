@@ -1,1 +1,1 @@
-# Let's Hack┗('ω')┛ムキッ
+# Let's Hack┗('ω')┛
