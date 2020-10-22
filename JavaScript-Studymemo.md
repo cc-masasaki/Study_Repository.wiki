@@ -28,8 +28,18 @@ typeof(NaN);
 </pre>
 ## Boolean(真偽型)
 <pre>
-trueとFalseの2つ。
+trueとfalseの2つ。
 真(True)か偽(False)か。
+!true;
+-> false
+!false;
+-> true
+
+真偽型も数値を持っている。
+trueは1、falseは0
+true + false;
+-> 1
+
 </pre>
 
 **ぶっとい**<br>
