@@ -51,6 +51,10 @@ typeof([]);
 typeof({});
 -> 'object'
 
+## Undefined()
+
+## NULL
+
 </pre>
 **ぶっとい**<br>
 _ななめってる_<br>
